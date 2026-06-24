@@ -23,4 +23,4 @@ Before opening a new issue, please search existing issues to see if it's already
 
 ## Privacy
 
-Listidian collects no personal data and requires no account. Your grocery data lives wherever you choose to put it — on your device, in iCloud Drive, or in a folder accessible to other apps. See the [App Store privacy details](#) for the full policy.
+Listidian collects no personal data and requires no account. Your grocery data lives wherever you choose to put it — on your device, in iCloud Drive, or in a folder accessible to other apps. See the [Listidian Privacy Policy](https://app.notion.com/p/marc-elewitz/Listidian-Privacy-Policy-696ad3c4cab74dbc975129bedb612fd7?source=copy_link) for the full policy.
